@@ -1,0 +1,41 @@
+
+.todo-items {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0px;
+}
+
+.todoitems-container {
+    display: flex;
+    align-items: center;
+    flex: 1;
+}
+
+.todoitems-text {
+    padding-left: 16px;
+    color: #404040;
+    font-size: 22px;
+}
+
+.todoitems-cross-icon {
+    cursor: pointer;
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    margin-left: 16px;
+    padding-right: 0;
+}
+
+.line-through {
+    text-decoration: line-through solid #505050 3px;
+}
+
+.todoitems-container img {
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    margin-right: 8px;
+    cursor: pointer;
+}
+
